@@ -1,0 +1,11 @@
+id,name,email,status,currency,amount
+cus_001,Acme Corp,billing@acme.com,active,USD,15000.00
+cus_002,Beta Industries,finance@beta.io,active,USD,8500.50
+cus_003,Gamma Ltd,accounts@gamma.co.uk,cancelled,GBP,3200.00
+cus_004,Delta Systems,ar@delta.de,active,EUR,22000.00
+cus_005,Epsilon SaaS,,trial,USD,0.00
+cus_006,Zeta Analytics,billing@zeta.in,active,INR,125000.00
+cus_007,Eta Corp,finance@eta.jp,paused,JPY,500000
+cus_008,Theta Inc,bad-email,active,USD,9999.99
+cus_009,Iota Ltd,billing@iota.com,past_due,USD,7500.25
+cus_010,Kappa Soft,kappa@kappa.io,active,USD,18750.00
